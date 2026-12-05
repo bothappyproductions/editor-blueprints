@@ -1,5 +1,5 @@
 {
-"synced": "2026-12-05T12:20:00Z",
+"synced": "2026-12-05T14:20:06Z",
 "source": "Monday Post Production board 2135456123 (tools/queue_status.py)",
 "items": {
 "12489938131": {
@@ -773,8 +773,8 @@
 "v": "V2"
 },
 "13354315549": {
-"st": "review",
-"label": "In review",
+"st": "edit",
+"label": "Editing",
 "due": "2026-12-05",
 "v": "V3"
 },
@@ -805,8 +805,8 @@
 "v": "V1"
 },
 "13354349810": {
-"st": "review",
-"label": "In review",
+"st": "client",
+"label": "With client",
 "v": "V2"
 },
 "13354368481": {
