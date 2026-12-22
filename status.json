@@ -1,5 +1,5 @@
 {
-"synced": "2026-12-22T00:20:03Z",
+"synced": "2026-12-22T02:19:58Z",
 "source": "Monday Post Production board 2135456123 (tools/queue_status.py)",
 "items": {
 "12489938131": {
@@ -840,9 +840,9 @@
 "v": "V5"
 },
 "13319123571": {
-"st": "client",
-"label": "With client",
-"v": "V2"
+"st": "review",
+"label": "In review",
+"v": "V3"
 },
 "13319113476": {
 "st": "closed",
@@ -856,9 +856,9 @@
 "v": "V3"
 },
 "13319733848": {
-"st": "client",
-"label": "With client",
-"v": "V2"
+"st": "review",
+"label": "In review",
+"v": "V3"
 },
 "13319733895": {
 "st": "closed",
@@ -1026,8 +1026,8 @@
 "v": "V9"
 },
 "13389717120": {
-"st": "revise",
-"label": "Needs revisions",
+"st": "edit",
+"label": "Editing",
 "v": "V2"
 },
 "13389717678": {
@@ -1069,14 +1069,14 @@
 "v": "V1"
 },
 "13328799358": {
-"st": "client",
-"label": "With client",
-"v": "V3"
+"st": "review",
+"label": "In review",
+"v": "V4"
 },
 "13328821336": {
-"st": "client",
-"label": "With client",
-"v": "V3"
+"st": "review",
+"label": "In review",
+"v": "V4"
 },
 "13391050680": {
 "st": "review",
@@ -1186,9 +1186,9 @@
 "v": "V5"
 },
 "13153576741": {
-"st": "revise",
-"label": "Needs revisions",
-"v": "V4"
+"st": "review",
+"label": "In review",
+"v": "V5"
 },
 "13083750636": {
 "st": "client",
